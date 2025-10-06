@@ -1,0 +1,13 @@
+# Build artefacts
+sort
+rpn
+algorithm
+*.o
+*.out
+*.dSYM/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
